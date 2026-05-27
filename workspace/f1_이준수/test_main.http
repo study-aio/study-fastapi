@@ -1,0 +1,18 @@
+# Test your FastAPI endpoints
+
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+POST http://127.0.0.1:8000/api/f1-predict
+Content-Type: application/json
+
+{
+  "driver_circuit_best": 71.5,
+  "circuit_altitude": 7,
+  "circuit_id": 18,
+  "month": 5
+}
+
+###
